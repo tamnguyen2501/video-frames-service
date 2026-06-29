@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local env / secrets
+.env
+*.env
+
+# Media tạm
+*.mp4
+*.jpg
+*.png
+*.webm
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
